@@ -11,6 +11,12 @@ A small panel for VS Code that sits beside Claude Code. It shows, live:
 
 It's written for slow computers. It's plain JavaScript with no dependencies and no build step, and it checks only while the panel is visible (every 10 seconds by default). When the panel is closed, it does nothing.
 
+*Unofficial: View Me Claude is an independent project. It is not made by, endorsed by or affiliated with Anthropic. "Claude" is a trademark of Anthropic.*
+
+## What it reads, and what it sends
+
+It reads your running processes (to find Claude sessions, builds and servers), runs `adb devices`, reads Claude Code's local session files (for the retired-agents list) and, if you turn on usage percentages, a small file it keeps at `~/.view-me-claude/usage.json`. **It sends nothing anywhere: no network requests, no telemetry.** Everything stays on your computer. The only file it changes outside its own folder is `~/.claude/settings.json`, and only after you click Turn on usage percentages and confirm.
+
 ## Install
 
 - **VS Code:** Extensions panel → search **View Me Claude** → Install. Or from the
