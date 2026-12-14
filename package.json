@@ -2,7 +2,7 @@
   "name": "view-me-claude",
   "displayName": "View Me Claude",
   "description": "A light panel beside Claude Code: your phones (adb), running Claude agents and builds, plan usage, servers your agents started, and recent sessions to resume. Unofficial; not affiliated with Anthropic.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "buggypather",
   "icon": "media/icon.png",
   "license": "MIT",

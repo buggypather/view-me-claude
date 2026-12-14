@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Says plainly that it is unofficial and not affiliated with Anthropic, and what it reads (nothing is sent anywhere).
+
 ## 0.2.0
 
 - Plan usage (5-hour session and week), servers your agents started, and recent sessions to
